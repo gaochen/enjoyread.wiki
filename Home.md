@@ -1,1 +1,1 @@
-Welcome to the enjoyread wiki!
+[引导页面](https://github.com/gaochen/enjoyread/wiki/%E5%BC%95%E5%AF%BC%E9%A1%B5%E9%9D%A2)
